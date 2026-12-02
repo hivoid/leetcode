@@ -6,6 +6,6 @@ def two_sum(nums: list[int], target: int) -> list[int]:
     for i, num in enumerate(nums):
         want = target - num
         if want in lookup:
-            return [i, lookup[want]]
+            return [lookup[want], i]
         lookup[num] = i
     return []
