@@ -1,5 +1,7 @@
 # algo-playground
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Personal algorithm practice library, implemented in Python and Go.
 Each problem is solved independently in both languages, with unit tests
 co-located next to the source code.
