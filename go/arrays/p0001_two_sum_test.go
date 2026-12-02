@@ -1,4 +1,4 @@
-package solution
+package arrays
 
 import "testing"
 

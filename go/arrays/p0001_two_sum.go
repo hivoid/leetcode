@@ -1,4 +1,4 @@
-package solution
+package arrays
 
 // TwoSum 返回 nums 中和为 target 的两个元素的下标。
 // 时间复杂度 O(n)，空间复杂度 O(n)。
