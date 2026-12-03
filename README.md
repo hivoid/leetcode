@@ -18,8 +18,8 @@ Problems are grouped by algorithm category:
 ```
 py/arrays/p0001_two_sum.py
 py/arrays/test_p0001_two_sum.py
-go/arrays/p0001_twosum.go
-go/arrays/p0001_twosum_test.go
+go/arrays/p0001_two_sum.go
+go/arrays/p0001_two_sum_test.go
 ```
 
 Categories include: `arrays`, `strings`, `linked_list`, `stack_queue`,
@@ -34,8 +34,9 @@ Each problem gets a globally unique, zero-padded sequence number
 |        | Source             | Test                    |
 | ------ | ------------------ | ----------------------- |
 | Python | `p0001_two_sum.py` | `test_p0001_two_sum.py` |
-| Go     | `p0001_twosum.go`  | `p0001_twosum_test.go`  |
-| Notes: |
+| Go     | `p0001_two_sum.go` | `p0001_two_sum_test.go` |
+
+Notes:
 
 - The sequence number is a stable identifier for lookup, not a sort order.
   Numbers are never reused or reassigned.
@@ -83,5 +84,5 @@ by `uv run` / `uv sync`. No manual venv activation required.
 2. Create the source and test files in the matching category directory,
    in both languages:
    - `py/<category>/pXXXX_name.py` + `test_pXXXX_name.py`
-   - `go/<category>/pXXXXname.go` + `pXXXXname_test.go`
+   - `go/<category>/pXXXX_name.go` + `pXXXX_name_test.go`
 3. Run `make test`.

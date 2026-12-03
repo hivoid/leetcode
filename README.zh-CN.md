@@ -18,8 +18,8 @@ go/     Go 解法
 ```
 py/arrays/p0001_two_sum.py
 py/arrays/test_p0001_two_sum.py
-go/arrays/p0001_twosum.go
-go/arrays/p0001_twosum_test.go
+go/arrays/p0001_two_sum.go
+go/arrays/p0001_two_sum_test.go
 ```
 
 分类包括：`arrays`、`strings`、`linked_list`、`stack_queue`、
@@ -34,7 +34,7 @@ go/arrays/p0001_twosum_test.go
 |        | 源码               | 测试                    |
 | ------ | ------------------ | ----------------------- |
 | Python | `p0001_two_sum.py` | `test_p0001_two_sum.py` |
-| Go     | `p0001_twosum.go`  | `p0001_twosum_test.go`  |
+| Go     | `p0001_two_sum.go` | `p0001_two_sum_test.go` |
 
 说明：
 
@@ -82,5 +82,5 @@ Python 依赖锁定在 `py/uv.lock`，由 `uv run` / `uv sync` 自动还原，
 1. 取下一个可用序号。
 2. 在对应分类目录下创建源码与测试文件（两种语言各一套）：
    - `py/<分类>/pXXXX_题目名.py` + `test_pXXXX_题目名.py`
-   - `go/<分类>/pXXXX题目名.go` + `pXXXX题目名_test.go`
+   - `go/<分类>/pXXXX_题目名.go` + `pXXXX_题目名_test.go`
 3. 运行 `make test`。
