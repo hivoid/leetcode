@@ -7,3 +7,7 @@ test-python:
 
 test-go:
 	cd go && go test ./...
+
+clean:
+	cd py && rm -rf .venv __pycache__ .pytest_cache
+	cd go && go clean
