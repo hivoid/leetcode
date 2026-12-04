@@ -86,3 +86,10 @@ by `uv run` / `uv sync`. No manual venv activation required.
    - `py/<category>/pXXXX_name.py` + `test_pXXXX_name.py`
    - `go/<category>/pXXXX_name.go` + `pXXXX_name_test.go`
 3. Run `make test`.
+
+## Solved Problems
+
+| #     | Problem         | Category    | LeetCode                                                             |
+| ----- | --------------- | ----------- | -------------------------------------------------------------------- |
+| p0001 | Two Sum         | arrays      | [1. Two Sum](https://leetcode.com/problems/two-sum/)                 |
+| p0002 | Add Two Numbers | linked_list | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) |
