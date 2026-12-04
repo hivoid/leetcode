@@ -84,3 +84,10 @@ Python 依赖锁定在 `py/uv.lock`，由 `uv run` / `uv sync` 自动还原，
    - `py/<分类>/pXXXX_题目名.py` + `test_pXXXX_题目名.py`
    - `go/<分类>/pXXXX_题目名.go` + `pXXXX_题目名_test.go`
 3. 运行 `make test`。
+
+## 已完成题目
+
+| 序号  | 题目                        | 分类        | LeetCode                                                     |
+| ----- | --------------------------- | ----------- | ------------------------------------------------------------ |
+| p0001 | 两数之和（Two Sum）         | arrays      | [1. 两数之和](https://leetcode.cn/problems/two-sum/)         |
+| p0002 | 两数相加（Add Two Numbers） | linked_list | [2. 两数相加](https://leetcode.cn/problems/add-two-numbers/) |
