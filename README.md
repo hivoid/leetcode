@@ -89,7 +89,8 @@ by `uv run` / `uv sync`. No manual venv activation required.
 
 ## Solved Problems
 
-| #     | Problem         | Category    | LeetCode                                                             |
-| ----- | --------------- | ----------- | -------------------------------------------------------------------- |
-| p0001 | Two Sum         | arrays      | [1. Two Sum](https://leetcode.com/problems/two-sum/)                 |
-| p0002 | Add Two Numbers | linked_list | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) |
+| #     | Problem                     | Category    | LeetCode                                                                                                                   |
+| ----- | --------------------------- | ----------- | -------------------------------------------------------------------------------------------------------------------------- |
+| p0001 | Two Sum                     | arrays      | [1. Two Sum](https://leetcode.com/problems/two-sum/)                                                                       |
+| p0002 | Add Two Numbers             | linked_list | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)                                                       |
+| p0003 | Length Of Longest Substring | strings     | [3. Length Of Longest Substring](https://leetcode.cn/problems/longest-substring-without-repeating-characters/description/) |

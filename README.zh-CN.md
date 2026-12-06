@@ -87,7 +87,8 @@ Python 依赖锁定在 `py/uv.lock`，由 `uv run` / `uv sync` 自动还原，
 
 ## 已完成题目
 
-| 序号  | 题目                        | 分类        | LeetCode                                                     |
-| ----- | --------------------------- | ----------- | ------------------------------------------------------------ |
-| p0001 | 两数之和（Two Sum）         | arrays      | [1. 两数之和](https://leetcode.cn/problems/two-sum/)         |
-| p0002 | 两数相加（Add Two Numbers） | linked_list | [2. 两数相加](https://leetcode.cn/problems/add-two-numbers/) |
+| 序号  | 题目                                                | 分类        | LeetCode                                                                                                            |
+| ----- | --------------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------------- |
+| p0001 | 两数之和（Two Sum）                                 | arrays      | [1. 两数之和](https://leetcode.cn/problems/two-sum/)                                                                |
+| p0002 | 两数相加（Add Two Numbers）                         | linked_list | [2. 两数相加](https://leetcode.cn/problems/add-two-numbers/)                                                        |
+| p0003 | 无重复字符的最长子串（Length Of Longest Substring） | strings     | [3. 无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/description/) |
