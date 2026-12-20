@@ -5,10 +5,10 @@ def find_median_sorted_arrays(nums1: list[int], nums2: list[int]) -> float:
         nums1, nums2 = nums2, nums1
         len1, len2 = len2, len1
     lo, hi = 0, len1
-    half = len1 + len2 + 1
+    half = (len1 + len2 + 1) // 2
     while lo < hi:
         i = (hi + lo + 1) // 2
-        j = half // 2 - i
+        j = half - i
         if nums1[i - 1] > nums2[j]:
             hi = i - 1
         else:
