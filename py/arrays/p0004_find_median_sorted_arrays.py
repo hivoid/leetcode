@@ -15,6 +15,7 @@ def find_median_sorted_arrays(nums1: list[int], nums2: list[int]) -> float:
     # i-1 和 j-1 表示的是 nums1 和 nums2 的左半元素最右侧下标
     # 即 (i,j) 及其以右部分为整体右半部分
     # 即 (i-1,j-1) 及其以左部分为整体左半部分
+    # i 为 0 时 nums1 全部在右, i 为 len1 时 nums1 全部在左
     lo, hi = 0, len1
     # half 为左半部分元素数量(偶数为 total/2, 奇数 total/2+1)
     # 两者统一计算如下
