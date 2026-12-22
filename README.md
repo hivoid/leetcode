@@ -94,3 +94,4 @@ by `uv run` / `uv sync`. No manual venv activation required.
 | p0001 | Two Sum                     | arrays      | [1. Two Sum](https://leetcode.com/problems/two-sum/)                                                           |
 | p0002 | Add Two Numbers             | linked_list | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)                                           |
 | p0003 | Length Of Longest Substring | strings     | [3. Length Of Longest Substring](https://leetcode.cn/problems/longest-substring-without-repeating-characters/) |
+| p0004 | Find Median Sorted Arrays   | strings     | [4. Find Median Sorted Arrays](https://leetcode.cn/problems/median-of-two-sorted-arrays/)                      |
